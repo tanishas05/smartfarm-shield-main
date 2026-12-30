@@ -62,7 +62,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/tanishas05/smartfarm-shield-main
-cd smartfarm-shield
+cd smartfarm-shield-main
 ```
 
 Install dependencies:
