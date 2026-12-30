@@ -61,7 +61,7 @@ Refer to `INTEGRATION.md` for setup details, database expectations, and hardware
 Clone the repository:
 
 ```bash
-git clone https://github.com/tavleenkaur26/smartfarm-shield.git
+git clone https://github.com/tanishas05/smartfarm-shield-main
 cd smartfarm-shield
 ```
 
