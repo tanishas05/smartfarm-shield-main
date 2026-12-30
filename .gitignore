@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Private ESP32 configuration
+firmware/SmartFarmShield/CloudConfig.h
+
+# Dependencies and build output
+node_modules/
+dist/
